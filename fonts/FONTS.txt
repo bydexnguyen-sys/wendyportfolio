@@ -1,0 +1,5 @@
+Fonts used on this site (all licensed under the SIL Open Font License 1.1):
+  Anton          - headings (OFL-Anton.txt)
+  Lora Italic    - script accents, Lora by Cyreal (OFL 1.1)
+  DM Sans        - body text (OFL-DM-Sans.txt)
+The files in this folder are subsets (Latin characters only) to keep the site small.
